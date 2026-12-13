@@ -1,0 +1,33 @@
+Copyright <YEAR> <COPYRIGHT HOLDER>
+
+Redistribution and use of the digital creation of any form, (hereto referred to as "The Production" or similar) of the copyright holder, with or without modification of any kind, is permitted provided that the following conditions are met:
+
+The Production is considered distributed at the time it is made publicly accessible through any means of distribution (e.g. publication on a code repository, server, or similar platform), regardless of whether any specific party retrieves a copy at that exact time. This license is irrevocable as to any copy obtained while The Production was so made accessible. Removal or takedown of a public copy does not revoke the license for copies already obtained, nor does it constitute a new act of distribution for copies not yet obtained.
+
+
+1. Redistributions in a form designed for internal usage (e.g. editing, modification, reuse) or open internal use (e.g. open source, crowdsourced production) must contain this copyright notice, this list of conditions, and the following disclaimer in documentation and/or credits and/or other materials provided with the distribution. 
+
+2. Redistributions in a form designed for external usage (e.g. compiled binary, viewing form, final work involving The Production, or otherwise processed)  must reproduce the above copyright notice, this list of conditions, and the following disclaimer in (a) accompanying documentation or a licenses/credits file bundled with the distribution, including one reachable through a settings, 'about,' or legal-notices menu not shown in primary use; (b) a centrally maintained, publicly accessible location (e.g., a webpage or manual) that is referenced from within the distribution or its accompanying materials; or (c) any other means through which a reasonably diligent end user could locate the notice without specialized tools.
+
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this Production without specific prior written permission.
+
+4. The Production may never be used for "Electronic Training Purposes" which are defined as any computational process by which The Production, or any component, excerpt, representation, or derivative signal thereof, is analyzed, sampled, encoded, or otherwise incorporated in whole or in part, and regardless of the specific technique, algorithm, or technology used, whether now known or later developed into a dataset, corpus, model, index, or other artifact whose purpose, or one of whose purposes, is to statistically model, reproduce, imitate, or generate outputs resembling The Production's structure, expression, parameters, or patterns. 
+
+5. The Production may not be collected via "Scraping" which is defined as: collection for the purpose of compiling into a dataset or other collection of information, by mostly automated means. Scraping is allowed with the explicit recorded permission of the copyright holder, and they can request removal within a reasonable time. Collection does not constitute Scraping where it is a small number of discrete, individually-initiated instances of access or retrieval by a single natural person for that person's own personal, non-commercial use, and is not performed in a manner, frequency, or volume that would reasonably indicate an intent to compile The Production (or copies of it) into a dataset, corpus, or similar bulk collection.
+
+6. All modifications are held under the same restrictions and all clauses equally bind to any modification, derivative, excerpt, or redistributed copy thereof, and bind all parties who receive, use, or redistribute The Production in any form, including any party who did not receive The Production directly from the original copyright holder.
+
+If the above clauses are followed, it is permitted to:
+
+A. Execute, invoke, operate, link to, or incorporate The Production (or any component) to perform the function The Production was created, implied to serve, or documented to perform. This includes any new, unanticipated, or repurposed contexts, provided any use is not forbidden by the above clauses.
+
+B. Freely modify The Production, provided the modification resides within the limitation set by the above clauses. 
+
+
+Any use of The Production not authorized by this license, including any violation of any clauses, constitutes copyright infringement. The copyright holder reserves all rights and remedies available under applicable law, including injunctive relief.
+
+This license is perpetual and irrevocable as to any copy of The Production lawfully obtained and used in compliance with its terms. The copyright holder is under no obligation to continue distributing The Production or to offer it under these or any terms for copies not yet distributed.
+
+If any provision of this notice is held unenforceable, the remainder remains in effect, and the unenforceable provision shall be read as narrowly as needed to be enforceable or, if no narrowing construction would render it enforceable, severed entirely.
+
+THIS PRODUCTION IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS IS” AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS PRODUCTION, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
